@@ -1,0 +1,47 @@
+.bg-container {
+  background-color: #161625;
+  min-height: 100vh;
+  padding: 30px;
+  font-family: 'Roboto';
+  color: #ffffff;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  color: #2cc6c6;
+  font-size: 24px;
+}
+
+.main-title {
+  color: #cbd5e1;
+  margin-top: 20px;
+}
+
+.heading {
+  margin-top: 30px;
+  color: #cbd5e1;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.failure-container {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.failure-img {
+  width: 250px;
+}
